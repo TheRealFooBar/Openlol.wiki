@@ -59,7 +59,7 @@ Table and property names are to be written in Pascal Casing, not camelCase. This
 |--------|------|-------------|---------|
 | ID | Integer | Primary Key, Autoincrement | |
 | SystemName | Text | Not Null, Unique | This should be a "safe" string, such as `CreatePost`. |
-| DisplayText | Text | Not Null | This should be a human-readable text, such as 'Can create new posts' |
+| DisplayName | Text | Not Null | This should be a human-readable text, such as 'Can create new posts' |
 | DisplayDescription | Text | | This should be a human-readable description of the permission, such as "This permission enables a user to create new posts" |
 
 ## RolePermission
