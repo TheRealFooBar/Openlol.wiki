@@ -76,7 +76,7 @@ Table and property names are to be written in Pascal Casing, not camelCase. This
 |--------|------|-------------|---------|
 | ID | Integer | Primary Key, Autoincrement | |
 | Title | Text | Not Null | |
-| Owner | Integer | Not Null, References User(ID) | |
+| Creator | Integer | Not Null, References User(ID) | |
 | Image | Text | Not Null, Unique | Path to the image file |
 | CreationTimestamp | Integer | Not Null | Unix-Timestamp of the creation date |
 
