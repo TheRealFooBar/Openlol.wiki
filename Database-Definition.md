@@ -86,7 +86,7 @@ Table and property names are to be written in Pascal Casing, not camelCase. This
 |--------|------|-------------|---------|
 | ID | Integer | Primary Key, Autoincrement | |
 | Post | Integer | Not Null, References Post(ID) | |
-| Owner | Integer | Not Null, References User(ID) | |
+| Creator | Integer | Not Null, References User(ID) | |
 | ReplyTo | Integer | References Comment(ID) | Make sure that the Post(ID) of this comment is the same as the one this comment is replying to |
 | Image | Text | | Path to the image of the comment, Optional |
 | CreationTimestamp | Integer | Not Null | Unix Timestamp of when the comment was created |
